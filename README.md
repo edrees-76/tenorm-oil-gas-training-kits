@@ -37,6 +37,19 @@
 
 الأشكال المنقولة من منشورات IAEA داخل ملفات Word استُبدلت بإطار يشير إلى أنها محذوفة من النسخة العامة، مع بقاء تعليق الشكل ورقمه وصفحته. الأشكال المنقولة من IOGP-412 باقية مع نسبتها إليه.
 
+### أسماء الملفات في جداول «ملفات المراجع»
+جداول «ملفات المراجع» داخل المحاور تذكر أسماء الملفات كما هي في مجلد المؤلف المحلي، لا كما سُمّيت في `sources/`. المقابلة:
+
+| الاسم في المحاور | الاسم في المستودع |
+|---|---|
+| `Managing naturally occurring.pdf` | `sources/IOGP-412_Managing-NORM-in-oil-and-gas_v3-2025.pdf` |
+| `Technologically enhanced naturally occurring radioactive materials.pdf` | `sources/Bou-Rabee-2009_TENORM-oil-industry-review_Nukleonika.pdf` |
+| `Radiological Impact Assessment of Class 3 Landfill of TENORM Waste.pdf` | `sources/Anggraini-2021_TENORM-landfill-RESRAD_EnNRJ.pdf` |
+| `Evaluation_of_radiation_hazard_potential.pdf` (بحث مصر 2014) | غير مرفق؛ لذا لا يمكن التحقق من إحالاته من المستودع |
+
+### أي النسخ هي المعتمدة؟
+ملفات Word في `exports/` هي النسخة المعتمدة والأحدث. ملفات Markdown في `axisN/` نسخ عمل قد تتأخر عن آخر تعديلات المستند في بعض المواضع (خاصة المحور الثاني).
+
 ## قواعد إعداد المحتوى (للمراجِع)
 1. كل معلومة علمية مأخوذة من المصادر أعلاه فقط، مع إحالة رقمية [n] إلى قائمة المراجع في نهاية المحور.
 2. أي شرح ليس من الملفات مُعلَّم صراحةً: «(توضيح تدريبي، غير مأخوذ من الملفات)».

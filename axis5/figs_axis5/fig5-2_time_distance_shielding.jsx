@@ -57,16 +57,17 @@ export default () => {
       <text data-claude-text-id='s-mean' x={xS + W - 12} y={mY - 20} direction='rtl' textAnchor='start' fontWeight='600' fill={ink}>ما تعنيه</text>
       <text data-claude-text-id='s-m1' x={xS + W - 12} y={mY} direction='rtl' textAnchor='start' fill={ink}>جاما: مواد كثيفة (رصاص، فولاذ) [2].</text>
       <text data-claude-text-id='s-m2' x={xS + W - 12} y={mY + step} direction='rtl' textAnchor='start' fill={ink}>بيتا: قطعة رقيقة من الألومنيوم أو</text>
-      <text data-claude-text-id='s-m3' x={xS + W - 12} y={mY + 2 * step} direction='rtl' textAnchor='start' fill={ink}>الفولاذ أو البلاستيك [16]؛ وقد يُفضَّل</text>
-      <text data-claude-text-id='s-m4' x={xS + W - 12} y={mY + 3 * step} direction='rtl' textAnchor='start' fill={ink}>البلاستيك مثالًا لتقليل إشعاع الكبح [17].</text>
+      <text data-claude-text-id='s-m3' x={xS + W - 12} y={mY + 2 * step} direction='rtl' textAnchor='start' fill={ink}>الفولاذ أو البلاستيك [16]؛ وبواعث بيتا</text>
+      <text data-claude-text-id='s-m4' x={xS + W - 12} y={mY + 3 * step} direction='rtl' textAnchor='start' fill={ink}>الصلبة قد تولّد إشعاع كبح [17].</text>
       <text data-claude-text-id='s-m5' x={xS + W - 12} y={mY + 4 * step} direction='rtl' textAnchor='start' fill={ink}>في المعدات: جدار المعدة نفسه</text>
       <text data-claude-text-id='s-m6' x={xS + W - 12} y={mY + 5 * step} direction='rtl' textAnchor='start' fill={ink}>ما دامت المادة داخله [18].</text>
       <text data-claude-text-id='s-limit' x={xS + W - 12} y={lY - 18} direction='rtl' textAnchor='start' fontWeight='600' fill={quiet}>حدّها</text>
       <text data-claude-text-id='s-l1' x={xS + W - 12} y={lY} direction='rtl' textAnchor='start' fill={quiet}>إضافة حجب لتراكم كبير «ليس من</text>
       <text data-claude-text-id='s-l2' x={xS + W - 12} y={lY + step} direction='rtl' textAnchor='start' fill={quiet}>المحتمل» [18]؛ والبدلة والقفاز لا</text>
-      <text data-claude-text-id='s-l3' x={xS + W - 12} y={lY + 2 * step} direction='rtl' textAnchor='start' fill={quiet}>يحجبان بيتا كليًا [16]؛ المادة والسماكة</text>
-      <text data-claude-text-id='s-l4' x={xS + W - 12} y={lY + 3 * step} direction='rtl' textAnchor='start' fill={quiet}>يحددهما المختص (توضيح تدريبي:</text>
-      <text data-claude-text-id='s-l5' x={xS + W - 12} y={lY + 4 * step} direction='rtl' textAnchor='start' fill={quiet}>الملفات لا توصي بترتيب معيّن)</text>
+      <text data-claude-text-id='s-l3' x={xS + W - 12} y={lY + 2 * step} direction='rtl' textAnchor='start' fill={quiet}>يحجبان بيتا كليًا [16]؛ ولإشعاع الكبح قد</text>
+      <text data-claude-text-id='s-l4' x={xS + W - 12} y={lY + 3 * step} direction='rtl' textAnchor='start' fill={quiet}>يُفضَّل أحيانًا البدء بمادة خفيفة كالبلاستيك،</text>
+      <text data-claude-text-id='s-l5' x={xS + W - 12} y={lY + 4 * step} direction='rtl' textAnchor='start' fill={quiet}>والاختيار للمختص (توضيح تدريبي، غير</text>
+      <text data-claude-text-id='s-l6' x={xS + W - 12} y={lY + 5 * step} direction='rtl' textAnchor='start' fill={quiet}>مأخوذ من الملفات؛ ولا ترتيب معيّن فيها)</text>
     </g>
     <g data-claude-anchor='bottom-internal'>
       <rect x='20' y='456' width='720' height='46' rx='8' fill={tint} stroke={edge} strokeWidth='1'/>
