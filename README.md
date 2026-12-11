@@ -37,6 +37,29 @@
 
 الأشكال المنقولة من منشورات IAEA داخل ملفات Word استُبدلت بإطار يشير إلى أنها محذوفة من النسخة العامة، مع بقاء تعليق الشكل ورقمه وصفحته. الأشكال المنقولة من IOGP-412 باقية مع نسبتها إليه.
 
+### المراجع الإضافية (أُضيفت في ديسمبر 2026، غير مرفقة)
+استُعملت للتحديث والإسناد التنظيمي في المحاور 1–7، ولا تُرفع هنا بسبب شروط النشر (IAEA تشترط الإذن؛ الدلائل الكندية والأسترالية للاستعمال الشخصي أو الداخلي). تُطلب من مواقع ناشريها. الدلائل الوطنية (كندا، المملكة المتحدة، أستراليا) تُعرض في المحاور أمثلةً وطنية لا متطلبات دولية.
+
+| المرجع | الملف في مجلد المؤلف «مراجع جديدة» |
+|---|---|
+| IAEA GSR Part 3 (2014), Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards | `pub1578_web-57265295.pdf` |
+| IAEA GSG-7 (2018), Occupational Radiation Protection | `pub1785_web.pdf` |
+| IAEA GSG-17 (2023), Application of the Concept of Exemption | `PUB2060_web.pdf` |
+| IAEA GSG-18 (2023), Application of the Concept of Clearance | `PUB2058_web.pdf` |
+| IAEA SSG-60 (2021), Management of Residues Containing NORM | `PUB1883_web.pdf` |
+| IAEA SSR-6 Rev. 2 (2025), Regulations for the Safe Transport of Radioactive Material | `p15912-PUB2120_web.pdf` |
+| IAEA Safety Reports Series No. 49 (2006) | `Pub1257_web.pdf` |
+| IAEA-TECDOC-2071, Holistic Approach to Management of NORM (Brazil) | `TE-2071web.pdf` |
+| IAEA-TECDOC-2136, Developing a National Level Inventory of NORM Residues and Waste | `TE-2136web.pdf` |
+| IAEA TCS-18 Rev.1 (بالعربية)، دورة تعليمية جامعية عليا في الوقاية من الإشعاعات | `TCS-18-R1_A_web.pdf` |
+| IAEA GSR Part 7 (بالعربية)، التأهب والتصدي للطوارئ | `P1708_A_web.pdf` |
+| Canadian NORM Guidelines (2011) | `norm-mrn-eng.pdf` |
+| Canadian NORM Guidelines Vol. III: Transportation (2021) | `27-20-2790-norm-guidelines-eng-final.pdf` |
+| UK NORM Waste Strategy (2014) | `Final_strategy_NORM.pdf` |
+| ARPANSA RPS-15 (2008)، NORM in exploration and mining (Annex 1: oil and gas) | `rps15.pdf` |
+
+المصطلحات: تبقى الكلمة المبسطة في النص، ويُذكر المصطلح العربي الرسمي للوكالة (TCS-18) بين قوسين عند أول ذكر وفي المسرد، مثل: الحجب (التدريع)، الحتمي (القطعي)، الملتزمة (المودعة).
+
 ### أسماء الملفات في جداول «ملفات المراجع»
 جداول «ملفات المراجع» داخل المحاور تذكر أسماء الملفات كما هي في مجلد المؤلف المحلي، لا كما سُمّيت في `sources/`. المقابلة:
 
