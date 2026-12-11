@@ -1,0 +1,18 @@
+# ax8 progress
+- [x] backup /tmp/ax8_src_precoord
+- [x] coordinator decisions applied (edits/coord.py)
+- [x] build: /tmp/ax8_build/make_docs.py -> /tmp/ax8/*.md + *_doc.md (63 refs); check.py passes
+- doc created: slug 770f5e65-360f-4fa1-8e92-d7688add4e57 url https://claude.ai/artifact/FhifYYvaJCoJjz187q5DVp tab e3d73301-f672 body 79cb967b-4697; pendings s1 mg30jdfcdpd.63 s2 .64 s3 .65 s4 .66 s5 .67 s6 .68 s7 .69 s9 .70 s8 .71
+- assets uploaded: docx ac1bfb937b5b650cf4f91bc07d7cabcf; fig28 3fbc994620e50018360aa3c26f6591af; fig29 43e49cb77ceb0d50045630ec0a90b4a5; fig30 9cae205c2bfd9e05c9d13ebe95e364d8; fig31 edaf705274e1296e6ce5f997b2f6bf02; fig32 4b402df9a9dbb920ba232af824a118f1
+- blobs: docx blob/3719c817-cc62; fig28 blob/371ad766-fc9c; fig29 blob/91033861-0d72; fig30 blob/cc5abb1e-3ea0; fig31 blob/66ff2ea9-bcdc; fig32 blob/17f867b0-766f
+- import v1 body 39ddef07-959e had 2 merged lists (s3 9.2); re-importing v2 with lists_without_preceding_blankline
+- import v2 OK: BODY NODE 16972915-0509 (tab e3d73301-f672). key block ids: title mg30jdfcdpd.0; s2 'انظر الشكل' 8-1 .4651, 8-7 .9019, 8-8 .10458, 8-9 .10908, 8-10 .12105; IMG placeholders .55253(8-2) .56257(8-3) .57231(8-4) .58352(8-5) .59153(8-6)
+- [x] byline inserted (.99662); 5 TCS images placed (rev 2). NEXT: widgets 8-1,8-7,8-8,8-9,8-10
+- [x] widget 8-1 node 6cbbad1b-0902 embed .99673
+- [x] 8-1 published (refs ltr)
+- [x] widget 8-7 node c3a81344-a18d embed .99674 (screenshot ok)
+- [x] widget 8-8 node 4d412a6f-ba98 embed .99675
+- [x] widget 8-9 node 44627dc9-66e5 embed .99676
+- [x] 8-9 pub 2 (barrier label moved)
+- [x] widget 8-10 node 734e8546-b872 embed .99677 (rev 7)
+- [x] export docx 1395736 B; copies to /mnt/project-files/axis8 done
