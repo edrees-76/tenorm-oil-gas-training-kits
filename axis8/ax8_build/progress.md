@@ -16,3 +16,4 @@
 - [x] 8-9 pub 2 (barrier label moved)
 - [x] widget 8-10 node 734e8546-b872 embed .99677 (rev 7)
 - [x] export docx 1395736 B; copies to /mnt/project-files/axis8 done
+- [x] review round (Antigravity+Codex, coordinator-verified) rev 25: FFP wording per TCS-40 p106 (8 places); doffing "أكثر وقاية" justification removed (6 places + widget 8-9 note-a/note-b, pub 4); GSR3 planned-exposure trainer note (full text s2 bullet + s4 نقاط تنبيه); refs 64-67 added (GSR3 p59/p60, GSG-7 p88/p90); files table pages updated; terminology الحجب (التدريع) checked OK (no change). md mirrored (ax8/*.md, ax8_build/*_doc.md, full.md, widgets jsx; rt.md is stale old roundtrip). docx exported -> /mnt/project-files/exports/المحور الثامن معدات الوقاية الشخصية.docx (1371691 B, rtl fixed)

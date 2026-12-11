@@ -67,8 +67,8 @@ export default () => {
     </g>
     <g data-claude-anchor='note-band'>
       <rect x='24' y='648' width='712' height='48' rx='8' fill='none' stroke={edge} strokeWidth='1.25'/>
-      <text data-claude-text-id='note-a' x='724' y='668' direction='rtl' textAnchor='start' fill={ink}>نزع جهاز التنفس آخرًا اقتراح تدريبي أكثر وقاية: يبقى الوجه مغطى بينما تُخلع القطع الملوثة.</text>
-      <text data-claude-text-id='note-b' x='724' y='686' direction='rtl' textAnchor='start' fill={quiet}>المراجع لا تحدد موضعه؛ والترتيب كله اقتراح تدريبي، وإجراء الموقع هو المرجع.</text>
+      <text data-claude-text-id='note-a' x='724' y='668' direction='rtl' textAnchor='start' fill={ink}>ترتيب مقترح للتدريب؛ لا تحدد المراجع موضع نزع جهاز التنفس في الترتيب.</text>
+      <text data-claude-text-id='note-b' x='724' y='686' direction='rtl' textAnchor='start' fill={quiet}>ويُتبع إجراء الموقع (اقتراح تدريبي، غير مأخوذ من الملفات).</text>
     </g>
   </svg>;
 };

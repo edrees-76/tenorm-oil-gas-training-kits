@@ -67,6 +67,10 @@
 | [61] | GSR Part 3 | ص85 (الاشتراط 24، الفقرات 3.88 إلى 3.90: تعيين المناطق المضبوطة؛ 3.90(c): عرض الرمز الذي توصي به ISO وتعليمات عند نقاط الدخول) |
 | [62] | IOGP-412 | ص39 (البند 7.1.2 (حدود منطقة العمل وعلامات التحذير)؛ الشكل 7.1 (لافتة تحذير بعلامة الإشعاع الدولية)) |
 | [63] | GSG-7 | ص267 (الفقرات 9.63 و9.64: تقييم النظارات الواقية قبل الاستعمال؛ مواصفات العدسات ومساحة التغطية (لم تُنقل تفاصيلها)) |
+| [64] | GSR Part 3 | ص59 (بداية القسم 3 «PLANNED EXPOSURE SITUATIONS» (حالات التعرض المخطط لها) والفقرة 3.1 (النطاق)؛ ويبدأ القسم 4 «EMERGENCY EXPOSURE SITUATIONS» في ص117، فتقع الفقرات 3.88 إلى 3.95 (ص85 إلى ص88) ضمن القسم 3) |
+| [65] | GSR Part 3 | ص60 (الفقرة 3.4: التعرض للمصادر الطبيعية يُعدّ عمومًا حالة تعرض قائمة تخضع لمتطلبات القسم 5؛ وتنطبق متطلبات القسم 3 حين يتجاوز تركيز النشاط في المادة لأي نويدة في سلسلة اضمحلال اليورانيوم أو الثوريوم 1 Bq/g أو تركيز 40K يتجاوز 10 Bq/g) |
+| [66] | GSG-7 | ص88 (الفقرة 3.159: التعرض المهني للمصادر الطبيعية يخضع عمومًا لمتطلبات حالات التعرض القائمة؛ وإذا تجاوز تركيز أي نويدة من سلسلتي 238U أو 232Th في أي مادة عملية 1 Bq/g، أو تجاوز 40K قيمة 10 Bq/g، عُدّ النشاط ممارسة وانطبقت متطلبات حالات التعرض المخطط لها) |
+| [67] | GSG-7 | ص90 (الفقرة 3.163: ينبغي اعتماد النهج المتدرج في التنظيم للأنشطة الصناعية التي تنطوي على NORM، وأسباب ذلك) |
 
 ### ملفات المراجع
 
@@ -77,8 +81,8 @@
 | TCS-40 | IAEA Training Course Series No. 40: Radiation Protection and the Management of Radioactive Waste in the Oil and Gas Industry (2010) | TCS-40_web. RADIATION PROTECTION AND THE.pdf | 47، 48، 51، 63، 97، 98، 99، 100، 101، 102، 103، 104، 105، 106، 107، 108، 109، 110، 111، 112، 113، 114، 115، 128، 133، 134 |
 | IOGP-412 | IOGP Report 412: Managing naturally occurring radioactive material (NORM) in the oil and gas industry، الإصدار 3.0، فبراير 2025 | Managing naturally occurring.pdf | 8، 20، 37، 38، 39، 40، 41، 45، 47، 48 |
 | SRS-34 | IAEA Safety Reports Series No. 34 (Radiation Protection and the Management of Radioactive Waste in the Oil and Gas Industry) | Pub1171_web.pdf | 70، 71، 72، 73، 76، 77 |
-| GSR Part 3 | IAEA Safety Standards Series No. GSR Part 3: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (2014) | مراجع جديدة/pub1578_web-57265295.pdf | ص85، ص86، ص87، ص88 |
-| GSG-7 | IAEA Safety Standards Series No. GSG-7: Occupational Radiation Protection (2018) | مراجع جديدة/pub1785_web.pdf | ص69، ص70، ص258، ص262، ص263، ص264، ص265، ص266، ص267، ص272 |
+| GSR Part 3 | IAEA Safety Standards Series No. GSR Part 3: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (2014) | مراجع جديدة/pub1578_web-57265295.pdf | ص59، ص60، ص85، ص86، ص87، ص88، ص117 |
+| GSG-7 | IAEA Safety Standards Series No. GSG-7: Occupational Radiation Protection (2018) | مراجع جديدة/pub1785_web.pdf | ص69، ص70، ص88، ص90، ص258، ص262، ص263، ص264، ص265، ص266، ص267، ص272 |
 | ARPANSA RPS-15 | ARPANSA Radiation Protection Series No. 15: Safety Guide for the Management of Naturally Occurring Radioactive Material (NORM) (2008) | مراجع جديدة/rps15.pdf | ص89، ص94، ص95 |
 | Canada 2011 | Federal Provincial Territorial Radiation Protection Committee (Health Canada): Canadian Guidelines for the Management of Naturally Occurring Radioactive Materials (NORM) (Revised 2011) | مراجع جديدة/norm-mrn-eng.pdf | ص31 |
 | TCS-18 (العربي) | IAEA Training Course Series No. 18 (Rev. 1): النسخة العربية (2020) | مراجع جديدة/TCS-18-R1_A_web.pdf | ص19، ص50، ص54 |
