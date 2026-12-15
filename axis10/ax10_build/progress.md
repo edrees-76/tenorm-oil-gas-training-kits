@@ -1,0 +1,20 @@
+# ax10 progress
+- [x] backup /tmp/ax10_src_precoord
+- [x] coord decision 1: added one-line 'worker never dilutes' bullet after s3 §4.6 dilution bullet; decisions 2-4 no change
+- [x] build: make_docs.py (order.json, 3 runs) -> /tmp/ax10 + *_doc.md (122 refs); check.py passes; full.docx (pandoc +lists_without_preceding_blankline, fix_docx 8 breaks)
+- doc created: slug bec88e45-da0c-413e-a4bb-e9aad1bf83e3 url https://claude.ai/artifact/QZQds35xkhuMLN1gHUyghg tab 00f27364-0614 initial body 173d0cf5-9623 (title only)
+- assets: docx 77c36fe4 blob/40e7a779-a6ee; fig7.2(10-3) blob/64eb8ff0-865f; fig12.1(10-7) blob/f8d39e87-75ef; fig13.1(10-8) blob/14ead913-0998; fig58(10-10) blob/ab8bab50-53d8; fig59(10-11) blob/f975b65c-2a1a
+- import OK: BODY NODE 195fb704-6e64 (tab 00f27364-0614) rev1, session m12xmg2k5f1; s2 'انظر' 10-1 .3995 10-4 .5239 10-6 .6260 10-2 .8010 10-5 .9288 10-9 .10494; IMG .70502(10-3) .71273(10-7) .72941(10-10) .73489(10-11) .81404(10-8 in s4)
+- [x] rev2: byline .107065; 5 photos placed (media .107071-.107075). NEXT: widgets 10-1,10-4,10-6,10-2,10-5,10-9 (embed after 'انظر' paragraph)
+- [x] widget 10-1 node 98f23515-c13f created+published (pub1, screenshot ok), NOT yet embedded
+- [x] widget 10-2 node 8cb38a7b-d8c1 pub1 screenshot ok, NOT yet embedded
+- [x] widget 10-4 node 702081a9-4267 pub1 ok, NOT yet embedded
+- [x] widget 10-5 node 540f7922-6981 pub2 (ref moved) ok, NOT yet embedded
+- [x] widget 10-6 node 9fe79db7-36de pub1 ok (UK national example), NOT yet embedded
+- [x] widget 10-9 node bfe3722f-ed44 pub1 ok
+- [x] rev3: all 6 widgets embedded: 10-1 .107076, 10-4 .107077, 10-6 .107078, 10-2 .107079, 10-5 .107080, 10-9 .107081. NEXT: check staged drafts, doc checks, export
+- [x] no staged drafts (10-5 read: pub2, no draft; others never edited)
+- [x] doc checks on export text: no tokens/غاما/جراي/bare التدريع/comma/range/<br>; 122 refs consecutive, all cited; figlist 10-1..10-11
+- [x] export docx (a4, fit, 11 images, no notes) -> fix_rtl (35 paras) -> /mnt/project-files/exports/المحور العاشر إدارة نفايات NORM وTENORM.docx (2282634 B); testzip OK; 0 &lt;br&gt;; widget images checked RTL OK
+- [x] /tmp/ax10 mirrored from doc versions (s1..s7) + s8_refs + s9_figlist
+- archive copied to /mnt/project-files/axis10 (ax10_src, ax10, ax10_build, widgets) — DONE
