@@ -1,0 +1,17 @@
+# ax9 progress
+- [x] backup /tmp/ax9_src_precoord
+- [x] coordinator decisions applied (edits/coord.py); refs B59 B60 O88 O90 added
+- [x] build: make_docs.py (order.json first-appearance, 3 runs) -> /tmp/ax9 + *_doc.md (109 refs); check.py passes; full.docx via pandoc +lists_without_preceding_blankline + fix_docx
+- doc created: slug 54f58e59-f8aa-4961-9283-35a5b1d235b6 url https://claude.ai/artifact/BVV9JvpqZL9hMkaF1ijRFB tab 33e24a3c-3c5d initial body 966ccbf5-cb57 (title only)
+- assets: docx 8f6c3352 blob/63b12814-6ac3; fig9.1(9-2) blob/bf54fd5a-4f36; fig51(9-3) blob/118a6aa4-3869; fig54(9-5) blob/7404fc9e-ea50; fig11.1(9-11) blob/0df9b2c9-d4fd
+- import OK: BODY NODE 769007e7-bdee (tab 33e24a3c-3c5d) rev1; s2 'انظر' 9-1 .4520 9-4 .8070 9-6 .9445 9-7 .10447 9-8 .12198 9-9 .13356 9-10 .14038; IMG .57782(9-2) .59184(9-3) .60088(9-5) .61011(9-11)
+- [x] rev2: byline .108474; 4 photos placed (media .108480-.108483). NEXT: widgets 9-1,9-4,9-6,9-7,9-8,9-9,9-10 (embed after 'انظر' paragraph)
+- [x] widget 9-1 node dd0384b9-056e embed .108484 (rev3)
+- [x] widget 9-4 node 0c247cf5-b988 embed .108485 (rev4)
+- [x] widget 9-6 node 32a7d021-28d3 embed .108486 (rev5)
+- [x] widget 9-7 node 3b2a8587-d8bb embed .108487 (rev6)
+- [x] widget 9-8 node 4588c561-d219 embed .108488 (rev7)
+- [x] widget 9-9 node d7a05fa0-6a9d embed .108489 (rev8)
+- [x] 9-9 pub2 (place-ref moved)
+- [x] widget 9-10 node 37a887bf-ed7a embed .108490 (rev9)
+- archive copied to /mnt/project-files/axis9 (ax9_src, ax9, ax9_build, widgets) — DONE
