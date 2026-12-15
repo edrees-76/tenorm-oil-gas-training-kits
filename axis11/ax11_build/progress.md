@@ -1,0 +1,21 @@
+# ax11 progress
+- [x] started; copied ax11_src -> /tmp/ax11_src; templates -> /tmp/ax11_build (ax10 scripts)
+- [x] build: make_docs.py (3 runs, order stable) -> /tmp/ax11 + *_doc.md; 93 refs; check.py passes; figs 11-1..11-8 (11-8 = optional TCS-40 Fig78 adopted); full.docx built
+- doc created: slug 82b26e70-d1c9-4852-8260-38c3d173f907 url https://claude.ai/artifact/H94fxBZBNn6VRHu9yXBEk6 tab 78efed13-67e3 initial body 54c0ace4-1de4 (title only)
+- assets: docx 5169d8fa blob/42b1e528-321f; fig76(11-6) blob/dfe2eaef-e3c5; fig78(11-8) blob/217b0326-2bae; fig82(11-7) blob/434b2729-3c96
+- import OK: BODY NODE 4146f488-e232 (tab 78efed13-67e3) rev1, session m5jn8qn09e9 (1 comment dropped notice); s2 انظر 11-1 .3911 11-2 .5505 11-3 .8307 11-5 .10116 11-4 .11183; IMG .57927(11-6) .58829(11-8) .59920(11-7)
+- [x] rev2: byline .93116; 3 photos placed (media .93122 11-6, .93123 11-8, .93124 11-7). NEXT: widgets 11-1..11-5 (embed after انظر paragraph)
+- [x] widget 11-1 node 95f8e822-7730 created+published (pub1), NOT yet embedded
+- [x] widget 11-1 screenshot ok (RTL)
+- [x] widget 11-2 node be3de55d-5070 pub1, NOT yet embedded
+- [x] widget 11-2 screenshot ok
+- [x] widget 11-3 node 779c21c1-8636 pub1, NOT yet embedded
+- [x] widget 11-3 screenshot ok
+- [x] widget 11-4 node 4c8c7028-8066 pub1, NOT yet embedded
+- [x] widget 11-4 screenshot ok
+- [x] widget 11-5 node 022eed6a-e477 pub1, NOT yet embedded
+- [x] widget 11-5 screenshot ok
+- [x] rev3: all 5 widgets embedded: 11-1 .93125, 11-2 .93126, 11-3 .93127, 11-5 .93128, 11-4 .93129. No widget ever edited after publish -> no staged drafts. NEXT: export docx
+- [x] export docx (a4, fit, 8 images: 5 widgets + 3 photos, notes []) -> fix_rtl in/out separate (38 paras; NOTE: in==out corrupts the file) -> /mnt/project-files/exports/المحور الحادي عشر الطوارئ والحوادث.docx (2323774 B); testzip OK; 0 &lt;br&gt;; export text: 0 tokens/غاما/جراي/figures.md/notes.md/بإذن من, no comma/range cites, refs 1..93 all cited; widget images RTL OK
+- [x] /tmp/ax11 mirrored from doc versions (s1..s7) + s8_refs + s9_figlist
+- archive copied to /mnt/project-files/axis11 (ax11_src unchanged, ax11, ax11_build, widgets) — DONE
