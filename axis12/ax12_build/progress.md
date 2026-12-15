@@ -1,0 +1,24 @@
+# ax12 progress
+- [x] started (fresh; no ax12_build existed); ax12_src -> /tmp/ax12_src; build dir /tmp/ax12_build (mirror here)
+- figures.md: all 6 figures are ORIGINAL widgets (12-1..12-6); NO transferred/source figures in this axis -> no «أشكال مرجعية مفصلة» section needed
+- [x] step1: make_docs.py (3 runs, order stable) -> /tmp/ax12 + *_doc.md; 153 refs (all map tokens used); check.py passes; full.docx built (pandoc + fix_docx 10 breaks)
+- [x] step2a: doc CREATED (title only): slug 286f180e-d741-4175-9867-805cdc729b4b url https://claude.ai/artifact/5zbJzhfFJEvVe3FajhtDH4 tab a75feb76-2e0a initial body f84395b5-120f (title only). DO NOT create another doc.
+- assets: docx asset 9d7c974a6b0535da2bf03559fa764bc7 -> blob/b1a47299-8a1e
+- [x] import OK: BODY NODE 724e1d90-f0f9 (tab a75feb76-2e0a) rev1 session mzh7bnvfxdf (1 comment dropped notice); s2 انظر pointers: 12-1 .4211, 12-2 .5437, 12-3 .6621, 12-4 .7566, 12-5 .9701, 12-6 .14470 (each followed by italic caption para). Title .0. NEXT: byline after .0, then widgets
+- [x] rev2: byline .126960. NEXT: widgets 12-1..12-6 (embed after انظر paragraph)
+- [x] widget 12-1 node dfd14e2b-55f8 created+published (pub1), NOT yet embedded
+- [x] widget 12-1 screenshot ok (RTL)
+- [x] widget 12-2 node 235f53f6-a8f9 pub1, NOT yet embedded
+- [x] widget 12-2 screenshot ok
+- [x] widget 12-3 node 15cbd783-1dd9 pub1, NOT yet embedded
+- [x] widget 12-3 screenshot ok
+- [x] widget 12-4 node 6b4ddd68-9c97 pub1, NOT yet embedded
+- [x] 12-4 pub2 (Bq/g split into unit+number elements); 12-1 pub2 (GSR name reordered). Both PUBLISHED, no drafts staged
+- [x] widget 12-4 screenshot ok (pub2); 12-1 pub2 screenshot ok
+- [x] widget 12-5 node c7c7cf4e-a3a9 pub1, NOT yet embedded
+- [x] widget 12-5 screenshot ok
+- [x] widget 12-6 node 4532d57e-1c6d pub1, NOT yet embedded
+- [x] widget 12-6 screenshot ok. NEXT: embed all 6 (one update, inserts after pointers)
+- [x] rev3: all 6 widgets embedded: 12-1 .126966, 12-2 .126967, 12-3 .126968, 12-4 .126969, 12-5 .126970, 12-6 .126971. All widgets published, no staged drafts. NEXT: export docx
+- [x] export docx (a4, fit, 6 widget images, notes []) -> fix_rtl in/out separate (28 paras) -> /mnt/project-files/exports/المحور الثاني عشر الإطار التنظيمي والمسؤوليات.docx (533271 B); testzip OK; 0 &lt;br&gt;; text: 0 [[tokens/غاما/جراي/figures.md/notes.md/بإذن من, no comma/range cites, refs 1..153 all cited; widget images RTL OK
+- [x] archive copied to /mnt/project-files/axis12 (ax12_src unchanged, ax12, ax12_build incl. widgets.py/wcode.json/widgets_jsx/doc_export*, widgets) — DONE. Note: widgets.py source matches published code (12-1/12-4 pub2 edits folded in).
