@@ -1,0 +1,20 @@
+# merged volume progress (resume from here; never create a 2nd Claude Doc)
+- [x] step0: created merged/, build/, src/
+- [x] step1: pandoc gfm of 12 axes -> src/axN/axN.md (+media)
+- [x] step2: analysis done. Decisions: Part = H1 «الباب N: title» + الغاية/الأهداف from card + full-text section (### -> ##); glossary/ref list removed per axis; original-diagram images in full text (1-1,1-7,2-2,2-3,3-3,3-7,3-8,4-1,4-2,4-5,4-6,5-1..5-4) replaced by «(الرسم التوضيحي في حقيبة المحور N)»; «في المحتوى العلمي (القسم K)» after a figure pointer -> «(الرسم التوضيحي في حقيبة المحور N: المحتوى العلمي، القسم K)»; source photos kept (downscaled). Canonical source by file name. Scripts: build/common.py, build/build.py
+- [x] step3: build.py ran -> full.md (571 unified refs of 985 raw; glossary 228 of 301; 37 figs)
+- [x] step4: verify.py -> build/verify_result.json: ALL OK (text identical, map ok, seq matches original, 571 listed consecutive, none missing/unused, first-appearance monotonic, 0 <br/<span/<img/[[); ax6 locals 62,63 -> same global 201
+- [x] step5: build/full.docx via build/mk_docx.sh (pandoc markdown reader), 3.99 MB, 42 images, 86 tables, 213 headings, 4832 citations survive; copied to /home/claude/merged/full.docx. NEXT: create Claude Doc (title only) — check this file first, never create twice
+- [x] step6: DOC CREATED (title only). slug 2e915572-ead6-43fd-9d54-0b08b24bdf6c url https://claude.ai/artifact/6kXH2A5cYLhvZXxw6GyDJK main tab file 7b999ad7-4077 initial body f0078f5e-189a (title para mtvcc285ybk.0). DO NOT CREATE ANOTHER DOC. NEXT: upload_asset /home/claude/merged/full.docx -> blob -> import batch
+- assets: docx asset 0c6e4c40a7d8e776f5796040d986ef01 -> blob/d402bdc8-a7d4. NEXT: import batch (node from blob under file 7b999ad7-4077, birthName Doc.ldoc)
+- [x] step7: IMPORT OK: BODY NODE 9ff64ae9-81cf (tab file 7b999ad7-4077) rev1 session mtvcc285ybk; notices: 1 comment dropped, 26 'image over cap' dropped (16 images came in). NEXT: find positions of the 26 missing images, upload them as assets -> blobs -> insert media
+- [ ] step8 in progress: 26 dropped images = full.md images #17-42 (ax6_image6 .. ax11_image8; list build/dropped_imgs.json), copied to /home/claude/merged/img; plan: upload_asset -> blobs -> insert ![](blob) BEFORE each figure's caption block (search 'الشكل X-Y:')
+- [x] step8a: 26 image assets uploaded (map build/img_assets.json). NEXT: blobs (batch) then insert
+- [x] step8b: 26 blobs created (blob ids in build/img_assets.json). NEXT: find caption block ids, insert media before captions
+- caption block ids (rev1) being collected in build/caption_ids.json
+- [x] step8c: all 22 caption ids collected; insert ops in build/insert_ops.json. NEXT: apply update (rev1)
+- [x] step8d: rev2: 26 images inserted before captions (media .711407-.711458). NEXT: export docx a4 fit -> check -> fix_rtl -> exports/
+- [x] step9a: exported rev2 docx (a4, fit; notes: 18 'list restart (over cap)' dropped) -> build/doc_export_raw.docx (3979988 B)
+- [x] step9b: fix_lists.py (18 lists restarted) + fix_rtl (in/out separate, 314 paras) -> /mnt/project-files/exports/المادة العلمية الكاملة — المحاور 1 إلى 12.docx; testzip OK; 0 &lt;br&gt;; 42 images in correct caption order; 4832 citations
+- [x] step10: cross_axis_issues.md written
+- [x] step11: report.md written; scripts archived in build/ (common.py build.py verify.py mk_docx.sh fix_lists.py fix_rtl_docx.py). DONE

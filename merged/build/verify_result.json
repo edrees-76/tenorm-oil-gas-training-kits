@@ -1,0 +1,249 @@
+{
+ "n_listed": 571,
+ "consecutive": true,
+ "missing_from_list": [],
+ "unused_in_list": [],
+ "first_appearance_monotonic": true,
+ "per_axis": {
+  "1": {
+   "citations": 147,
+   "distinct_local": 50,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "2": {
+   "citations": 297,
+   "distinct_local": 56,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "3": {
+   "citations": 320,
+   "distinct_local": 71,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "4": {
+   "citations": 296,
+   "distinct_local": 63,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "5": {
+   "citations": 300,
+   "distinct_local": 55,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "6": {
+   "citations": 411,
+   "distinct_local": 62,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": null,
+   "ambiguous_globals": {
+    "201": [
+     "62",
+     "63"
+    ]
+   },
+   "seq_matches_original": true
+  },
+  "7": {
+   "citations": 218,
+   "distinct_local": 49,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "8": {
+   "citations": 289,
+   "distinct_local": 66,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "9": {
+   "citations": 308,
+   "distinct_local": 104,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "10": {
+   "citations": 398,
+   "distinct_local": 117,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "11": {
+   "citations": 319,
+   "distinct_local": 88,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  },
+  "12": {
+   "citations": 484,
+   "distinct_local": 147,
+   "text_identical": true,
+   "map_ok": true,
+   "backmap_identical": true,
+   "ambiguous_globals": {},
+   "seq_matches_original": true
+  }
+ },
+ "all_ok": true,
+ "spot_check": [
+  {
+   "axis": 12,
+   "local": 1,
+   "axis_row": "GSR Part 3 | ص55 (المتطلب 4 و2.39-2.41: المسؤولية الأولى لا يمكن تفويضها؛ الأطراف ا",
+   "global_n": 475,
+   "unified": "GSR Part 3 | p55 | ص55 (المتطلب 4 و2.39-2.41: المسؤولية الأولى لا يمكن تفويضها؛ الأطراف ا",
+   "match": true
+  },
+  {
+   "axis": 10,
+   "local": 109,
+   "axis_row": "SSG-60 | ص63 (6.22 المعالجة؛ 6.23 خيارات البقايا السائلة؛ 6.24 الترخيص بالتصريف",
+   "global_n": 403,
+   "unified": "SSG-60 | p63 | ص63 (6.22 المعالجة؛ 6.23 خيارات البقايا السائلة؛ 6.24 الترخيص بالتصريف",
+   "match": true
+  },
+  {
+   "axis": 3,
+   "local": 68,
+   "axis_row": "ARPANSA RPS-15 | ص92–93 (البند A1.4.3: الرصاص-210 في معدات LPG؛ نواتج الرادون الطويلة ا",
+   "global_n": 88,
+   "unified": "ARPANSA RPS-15 | p92 | ص92 (الملحق 1: خارج أعمال الصيانة لا يكون مصدرَ تعرض خارجي إلا بواعث ج",
+   "match": true
+  },
+  {
+   "axis": 7,
+   "local": 30,
+   "axis_row": "TCS-40 | ص135 (الشكلان 50 و51: الشكل 51 حاجز يحدد منطقة مضبوطة لتقييد الوصول إل",
+   "global_n": 179,
+   "unified": "TCS-40 | p135 | ص135 (الشكل 50 (عاملون بمعدات وقاية يزيلون التلوث) والشكل 51 (حاجز يحد",
+   "match": true
+  },
+  {
+   "axis": 10,
+   "local": 23,
+   "axis_row": "IOGP-412 | ص55 (الشكل 13.1: خيارات التخلص (فيه أرقام))",
+   "global_n": 392,
+   "unified": "IOGP-412 | p55 | ص55 (الشكل 13.1: خيارات التخلص (فيه أرقام))",
+   "match": true
+  },
+  {
+   "axis": 11,
+   "local": 46,
+   "axis_row": "GSG-7 | ص103 (4.18-4.19: فئات عمال الطوارئ الثلاث (الفئة 1 يلزم تعيينها وتدريب",
+   "global_n": 454,
+   "unified": "GSG-7 | p103 | ص103 (4.18-4.19: فئات عمال الطوارئ الثلاث (الفئة 1 يلزم تعيينها وتدريب",
+   "match": true
+  },
+  {
+   "axis": 9,
+   "local": 80,
+   "axis_row": "SSR-6 (Rev. 2) | ص24 (الفقرة 110: للمواد المشعة ذات الخصائص الخطرة الأخرى تنطبق لوائح ا",
+   "global_n": 306,
+   "unified": "SSR-6 (Rev. 2) | p24 | ص24 (الفقرة 110: للمواد المشعة ذات الخصائص الخطرة الأخرى تنطبق لوائح ا",
+   "match": true
+  },
+  {
+   "axis": 12,
+   "local": 127,
+   "axis_row": "GSG-7 | ص116 (5.41-5.42: عند الاستعانة بمقاولين تبقى المسؤولية العامة عن الوقا",
+   "global_n": 547,
+   "unified": "GSG-7 | p116 | ص116 (5.41-5.42: عند الاستعانة بمقاولين تبقى المسؤولية العامة عن الوقا",
+   "match": true
+  },
+  {
+   "axis": 10,
+   "local": 114,
+   "axis_row": "Indonesia 2021 | ص9 (مناقشة: الرادون وقيمة النتائج للتخطيط)",
+   "global_n": 411,
+   "unified": "Indonesia 2021 | p9 | ص9 (مناقشة: الرادون وقيمة النتائج للتخطيط)",
+   "match": true
+  },
+  {
+   "axis": 10,
+   "local": 40,
+   "axis_row": "SRS-34 | ص84 (التصريف البحري (متطلبات تختلف بين الدول، وقد لا توجد)؛ برك التسرب",
+   "global_n": 379,
+   "unified": "SRS-34 | p84 | ص84 (التصريف البحري (متطلبات تختلف بين الدول، وقد لا توجد)؛ برك التسرب",
+   "match": true
+  },
+  {
+   "axis": 9,
+   "local": 5,
+   "axis_row": "TCS-40 | ص138 (12.5.1.4 الطرق الكاشطة (الجاف يُتجنَّب عادةً) وHPWJ (10–250 ميجا",
+   "global_n": 274,
+   "unified": "TCS-40 | p138 | ص138 (12.5.1.4 الطرق الكاشطة (الجاف يُتجنَّب عادةً) وHPWJ (10–250 ميجا",
+   "match": true
+  },
+  {
+   "axis": 8,
+   "local": 5,
+   "axis_row": "TCS-40 | ص105 (تتمة 11.5.1 (معامل الحماية APF/NPF والتسرب IL؛ عاملا الفاعلية: خ",
+   "global_n": 243,
+   "unified": "TCS-40 | p105 | ص105 (تتمة 11.5.1 (معامل الحماية APF/NPF والتسرب IL؛ عاملا الفاعلية: خ",
+   "match": true
+  },
+  {
+   "axis": 6,
+   "local": 39,
+   "axis_row": "SRS-34 | ص106 (ختام I.1.4 (كواشف جاما والعينات لمطيافية جاما)، I.1.5 (تلوث الهو",
+   "global_n": 205,
+   "unified": "SRS-34 | p106 | ص106 (ختام I.1.4 (كواشف جاما والعينات لمطيافية جاما)، I.1.5 (تلوث الهو",
+   "match": true
+  },
+  {
+   "axis": 11,
+   "local": 36,
+   "axis_row": "SRS-34 | ص45 (تتمة 3.5.6: تجميع الأشياء الملوثة؛ مراقبة التلوث الداخلي؛ أسوار و",
+   "global_n": 444,
+   "unified": "SRS-34 | p45 | ص45 (تتمة 3.5.6: تجميع الأشياء الملوثة؛ مراقبة التلوث الداخلي؛ أسوار و",
+   "match": true
+  },
+  {
+   "axis": 9,
+   "local": 29,
+   "axis_row": "SRS-34 | ص114 (الجدول VI: طرق إزالة تلوث NORM (يدوي، حفر وتوسيع، HPWJ، شفط، كيم",
+   "global_n": 295,
+   "unified": "SRS-34 | p114 | ص114 (الجدول VI: طرق إزالة تلوث NORM (يدوي، حفر وتوسيع، HPWJ، شفط، كيم",
+   "match": true
+  }
+ ],
+ "br_leaks": 0,
+ "span_leaks": 0,
+ "img_html": 0,
+ "double_bracket": 0
+}
