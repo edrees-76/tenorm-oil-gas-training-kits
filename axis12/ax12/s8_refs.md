@@ -157,6 +157,20 @@
 | [151] | TCS-40 | ص106 (11.5: عوامل الحماية (APF/NPF) تعتمد على اللوائح والمعايير الوطنية؛ مثال لسلطة رقابية قد تشترط عامل 3 لعمل منخفض الخطر و«100 على الأقل» للاستعمال المستمر (مثال لا يُنقل)) |
 | [152] | IOGP-412 | ص46 (معيار قبول لإزالة التلوث من المعدات: خالية من تلوث مشع قابل للكشف «أقل من ضعف الخلفية» (للمدرب فقط)) |
 | [153] | TCS-40 | ص165 ((i): مسؤول الوقاية عن إزالة تلوث NORM يرصد ليحدد هل تستوفي القطعة معايير رفع الرقابة قبل اعتمادها والإفراج عنها) |
+| [154] | TCS-40 | ص134 (12.5: الهيئة الرقابية تحتاج إلى وضع شروط لحماية العمال والجمهور والبيئة، والتخلص الآمن من النفايات الصلبة، وتصريف المياه الملوثة، والإفراج المشروط أو غير المشروط عن المكونات التي أُزيل تلوثها (دون قيم)) |
+| [155] | TCS-40 | ص47 (4.3.4: التلوث الثابت «لم يعد يمثل خطر تلوث، بل خطر إشعاع»؛ حدود التلوث الثابت بمعدل جرعة (µSv/h مثلًا) وغير الثابت بالنشاط لكل وحدة مساحة (Bq/cm2 مثلًا)؛ دون قيم رقمية) |
+| [156] | SSR-6 (Rev. 2) | ص27 (الفقرة 214: «Contamination shall mean» وجود مادة مشعة على سطح بأكثر من 0.4 Bq/cm2 لباعثات بيتا وجاما وألفا منخفضة السمية أو 0.04 Bq/cm2 لباعثات ألفا الأخرى؛ 215: تعريف التلوث غير الثابت (للنقل)) |
+| [157] | GSG-18 | ص101 (II–9 وII–10: قيم SSR-6 للتلوث السطحي (0.4 و0.04 Bq/cm2 في تعريف التلوث، للثابت وغير الثابت؛ 4 و0.4 Bq/cm2 لحد SCO-I وللطرود ووسائل النقل، غير الثابت فقط، متوسطًا على 300 cm2) غير قابلة للتطبيق على رفع الرقابة) |
+| [158] | GSG-18 | ص99 (II–7: كل مستويات رفع الرقابة بالتلوث السطحي في الجدول II–1 مشتقة على أساس جرعة فعالة فردية 10 µSv في السنة (رفع رقابة عام)) |
+| [159] | GSG-18 | ص100 (الجدول II–1: أمثلة لمستويات رفع الرقابة العام بالتلوث السطحي (Bq/cm2) من المفوضية الأوروبية وألمانيا والولايات المتحدة، منها Co-60: 1 وAm-241: 0.1 (مقرَّبة)؛ لا يتضمن Ra-226 ولا Pb-210) |
+| [160] | IOGP-412 | ص35 (5.1.5: كثيرًا ما يُطبَّق معيار «ضعفين إلى ثلاثة أضعاف» عدّ الخلفية الطبيعية (cps) مستوى تمييز لبيان تلوث سطح بنويدات NOR (قياس بيتا)) |
+| [161] | IOGP-412 | ص41 (7.1.10: بعد إنهاء العمل، القراءة الأكبر من ضعف مستويات الخلفية مؤشر إيجابي على التلوث وينبغي التعامل معها على هذا الأساس) |
+| [162] | GSG-18 | ص75 (7.19: حدود التلوث السطحي في الفقرة 508 من SSR-6 مشتقة للنقل وليست ذات صلة برفع الرقابة فلا ينبغي استعمالها لأغراضه؛ 7.23: الشروط المرتبطة برفع الرقابة الخاص (كمية ومصير أو وجهة محددة) تحتاج أن تُستوفى (مثال الخردة المشروط صهرها)) |
+| [163] | GSG-18 | ص98 (II–1 وII–3: GSR Part 3 لا تحدد قيمًا لمستويات رفع الرقابة بالتلوث السطحي؛ قيم SSR-6 للتلوث السطحي ليست مستويات رفع رقابة و«كثيرًا ما أُسيء استعمالها» على أنها كذلك) |
+| [164] | GSG-18 | ص22 (1.10(e) والحاشية 2: القيم الفعلية لمستويات رفع الرقابة الخاص تعتمد على الظروف؛ لذلك لا يقترح الدليل قيمًا محددة) |
+| [165] | SRS-34 | ص73 (5.5.3: الهيئة الرقابية تحتاج إلى وضع شروط (a)-(d)، منها (d) الإفراج المشروط أو غير المشروط عن المكونات التي أُزيل تلوثها (دون قيم)) |
+| [166] | GSG-18 | ص70 (7.1 (اقتباس I.13 من GSR Part 3): يجوز للهيئة الرقابية منح رفع رقابة لحالات محددة على أساس معايير رفع الرقابة العام، مع مراعاة الشكل والاستعمال أو طريقة التخلص، بتركيز النشاط لكل وحدة كتلة أو مساحة؛ أمثلة: الخردة للصهر والمباني للهدم والنفايات للمطامر) |
+| [167] | GSG-18 | ص103 (Annex III والحاشية 1: في المملكة المتحدة يسمى رفع الرقابة الخاص «specific (conditional) exemption» (مثال وطني)) |
 
 ### ملفات المراجع
 
@@ -167,14 +181,14 @@
 | GSR Part 3 | IAEA Safety Standards Series No. GSR Part 3: Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards (2014) | مراجع جديدة/pub1578_web-57265295.pdf | ص31، ص38، ص39، ص44، ص45، ص46، ص48، ص49، ص50، ص53، ص55، ص56، ص60، ص61، ص62، ص63، ص64، ص65، ص74، ص76، ص79، ص80، ص81، ص82، ص83، ص84، ص85، ص86، ص87، ص88، ص90، ص91، ص92، ص93، ص130، ص132، ص135، ص136، ص138، ص139، ص141، ص158، ص162، ص163، ص405، ص413، ص421، ص423، ص436، ص438، ص439، ص440، ص446 |
 | GSG-7 | IAEA Safety Standards Series No. GSG-7: Occupational Radiation Protection (2018) | مراجع جديدة/pub1785_web.pdf | ص12، ص13، ص14، ص49، ص62، ص65، ص68، ص69، ص84، ص85، ص86، ص88، ص89، ص90، ص91، ص116، ص131، ص132، ص134، ص135، ص136، ص137، ص138، ص144، ص145، ص149 |
 | GSG-17 | IAEA Safety Standards Series No. GSG-17: Application of the Concept of Exemption (2023) | مراجع جديدة/PUB2060_web.pdf | ص22، ص23، ص24، ص25، ص42، ص43، ص46 |
-| GSG-18 | IAEA Safety Standards Series No. GSG-18: Application of the Concept of Clearance (2023) | مراجع جديدة/PUB2058_web.pdf | ص21، ص29، ص30، ص36، ص37، ص62، ص63 |
+| GSG-18 | IAEA Safety Standards Series No. GSG-18: Application of the Concept of Clearance (2023) | مراجع جديدة/PUB2058_web.pdf | ص21، ص22، ص29، ص30، ص36، ص37، ص62، ص63، ص70، ص75، ص98، ص99، ص100، ص101، ص103 |
 | SSG-60 | IAEA Safety Standards Series No. SSG-60: Management of Residues Containing Naturally Occurring Radioactive Material from Uranium Production and Other Activities (2021) | مراجع جديدة/PUB1883_web.pdf | ص37، ص38، ص39، ص40، ص41 |
-| SSR-6 (Rev. 2) | IAEA Safety Standards Series No. SSR-6 (Rev. 2): Regulations for the Safe Transport of Radioactive Material, 2025 Edition | مراجع جديدة/p15912-PUB2120_web.pdf | ص23، ص41 |
+| SSR-6 (Rev. 2) | IAEA Safety Standards Series No. SSR-6 (Rev. 2): Regulations for the Safe Transport of Radioactive Material, 2025 Edition | مراجع جديدة/p15912-PUB2120_web.pdf | ص23، ص27، ص41 |
 | GSR Part 7 (العربي) | IAEA Safety Standards Series No. GSR Part 7: التأهب والتصدي لحالات الطوارئ النووية أو الإشعاعية (2015)، النسخة العربية | مراجع جديدة/P1708_A_web.pdf | ص36، ص42 |
 | TCS-18 (العربي) | IAEA Training Course Series No. 18 (Rev. 1): النسخة العربية (2020) | مراجع جديدة/TCS-18-R1_A_web.pdf | ص14، ص39، ص48، ص50، ص52، ص54، ص58 |
-| TCS-40 | IAEA Training Course Series No. 40: Radiation Protection and the Management of Radioactive Waste in the Oil and Gas Industry (2010) | TCS-40_web. RADIATION PROTECTION AND THE.pdf | 42، 48، 49، 50، 51، 59، 60، 61، 62، 63، 64، 65، 106، 165 |
-| SRS-34 | IAEA Safety Reports Series No. 34: Radiation Protection and the Management of Radioactive Waste in the Oil and Gas Industry (2003) | Pub1171_web.pdf | 95، 96، 97، 98، 99، 119، 122، 123 |
-| IOGP-412 | IOGP Report 412: Managing naturally occurring radioactive material (NORM) in the oil and gas industry، الإصدار 3.0، فبراير 2025 | Managing naturally occurring.pdf | 29، 30، 39، 42، 46 |
+| TCS-40 | IAEA Training Course Series No. 40: Radiation Protection and the Management of Radioactive Waste in the Oil and Gas Industry (2010) | TCS-40_web. RADIATION PROTECTION AND THE.pdf | 42، 47، 48، 49، 50، 51، 59، 60، 61، 62، 63، 64، 65، 106، 134، 165 |
+| SRS-34 | IAEA Safety Reports Series No. 34: Radiation Protection and the Management of Radioactive Waste in the Oil and Gas Industry (2003) | Pub1171_web.pdf | 73، 95، 96، 97، 98، 99، 119، 122، 123 |
+| IOGP-412 | IOGP Report 412: Managing naturally occurring radioactive material (NORM) in the oil and gas industry، الإصدار 3.0، فبراير 2025 | Managing naturally occurring.pdf | 29، 30، 35، 39، 41، 42، 46 |
 | TECDOC-1712 | IAEA-TECDOC-1712: Management of NORM Residues (2013) | TE-1712_web.pdf | 25 |
 | TECDOC-1484 | IAEA-TECDOC-1484: Regulatory and Management Approaches for the Control of Environmental Residues Containing Naturally Occurring Radioactive Material (NORM), Proceedings of a Technical Meeting, Vienna, 6–10 December 2004 (2006) | te_1484_web.pdf | 9 |
 | TECDOC-2136 | IAEA-TECDOC-2136: Developing a National Level Inventory of NORM Residues and Waste | مراجع جديدة/TE-2136web.pdf | ص11، ص35، ص63، ص64 |

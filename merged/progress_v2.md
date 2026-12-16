@@ -1,0 +1,81 @@
+# merged volume V2 (complete kit) progress — resume from here
+Doc target: SAME doc slug 2e915572-ead6-43fd-9d54-0b08b24bdf6c url https://claude.ai/artifact/6kXH2A5cYLhvZXxw6GyDJK tab 7b999ad7-4077 (v1 body node 9ff64ae9-81cf). Never create a second doc unless replace is impossible (then log here).
+- [x] v2.0: v1 files copied to merged/v1/ (full.md, map, reports, scripts, v1 export docx)
+- [x] v2.1: pandoc of 12 CURRENT exports -> merged/src_v2/axN/axN.md (+media); exact name match (الثاني vs الثاني عشر)
+- [x] v2.2: build/build_v2.py written & run -> full_v2.md, renumber_map_v2.json, build/state_v2.json, build/widgets_v2.json (53 widgets placeholders WIDGETPH-<fig>), img_v2 (43 photos). 584 unified of 999 raw; 11 local refs uncited in text (maybe only in widgets -> must add widget cites to numbering)
+- doc ids found: Ax1 prose 1321c164-ec30 (widgets 1-1 279d57c9-ac95, 1-7 e367b6ce-d638); Ax4 prose 1fe90b65-b625 (4-1 c64a755b-a9b5, 4-2 63108700-cbf2, 4-5 e6c7c08d-a553, 4-6 ce692239-98a7); Ax2 prose cf766d61-bfbd; Ax3 98a868ff-6495; Ax5 a0aacce6-0c04; Ax6 c3ca04d4-bd42; Ax7 ec1e73c4-f9de
+- NOTE: batch with several {verb:read,...,engine:widget} works for reading many widgets in one call
+- [x] v2.3: all 53 source widget node ids found -> build/widget_src_ids.json (none missing). NEXT: batch-read widget code per axis (repeat reads so result is persisted to file), save to build/widgets_src/axN_<fig>.jsx
+- [x] v2.4: 53 widget codes read LIVE (batch reads) -> build/widgets_src/axN_<fig>.jsx (8-12 identical to local jsx); widget [n] labels included in numbering at placeholder position
+- [x] v2.5: build_v2 final: 586 unified refs from 999 local (ALL 999 used: figure-list copyright notes kept as «ملاحظات قوائم الأشكال في المحاور»; glossary dropped-definition cites kept in refs column); glossary 226/301; figs 91; widgets 53; photos 43
+- [x] v2.6: verify_v2.py -> build/verify_result_v2.json ALL OK (text identical, map, backmap, seq = raw source, 586 consecutive, none missing/unused, monotonic incl. widgets, 20 spot checks True, 0 leaks). ax6 locals 62,63 -> same global 212
+- [x] v2.7: build/full_v2.docx (4.31 MB; 43 images, 163 tables, 53 placeholders, 9225 cites). NEXT: replace doc content via import (same doc)
+- assets v2: docx asset 0a39c5817ae7060ea25175e8eb7e51fa -> blob/7dab06a1-884c (test jsx asset/blob blob/e55f13c0-cde3 unused; widget create does not accept a blob source). NEXT: import batch replacing tab 7b999ad7-4077 content
+- [x] v2.8: single import refused (tab max 20,000 blocks; 28,574). SPLIT into 3 tabs: build/tab{1,2,3}_v2.md/.docx (Parts 1-6 + front | Parts 7-12 | back matter). blobs: tab1 blob/21d1f355-f1c4, tab2 blob/9beca81f-1169, tab3 blob/b828a5ca-4b72. NEXT: import tab1 into existing tab 7b999ad7-4077 (replace), create tabs 2,3
+- [x] v2.9: TAB1 IMPORTED into existing tab 7b999ad7-4077: new body node 64b19189-dfac (rev1, session mtvcc285ybk). Old v1 body 9ff64ae9-81cf no longer shown. notices: 1 comment dropped, 9 images over cap dropped. NEXT: create tabs 2,3 (import), rename tabs+doc
+- [x] v2.10: TAB2 created: file 216e13ec-1459 'الأبواب 7–12' order a1, body node e30b0f76-4259; 2 images over cap dropped. Tab1 renamed 'الأبواب 1–6' order a0. NEXT: tab3 (back matter) + doc rename
+- [x] v2.11: TAB3 created: file 9fa86291-23bc 'الملاحق الموحدة' order a2, body c8843fbc-2c4d. Doc renamed to new title (frame.title confirmed). NEXT: re-insert 11 dropped images (9 in tab1, 2 in tab2) via upload_asset->blob->insert before captions
+- [x] v2.12a: 11 dropped images uploaded + blobs created -> build/img_assets_v2.json. NEXT: search captions, insert before captions
+- [x] v2.12: 11 images inserted before captions (tab1 rev2: 6-2,6-3,6-4,6-6,6-9; tab2 rev2: 11-8, 11-7). NEXT: widget rebuild axis by axis
+- [x] v2.13a: placeholder block ids+hashes (rev2) -> build/ph_ids_v2.json; remapped widget code -> build/widgets_v2_code/ (remap_widgets.py, all 53 cites == widgets_v2.json globals, all in 1..586). NEXT: per widget batch create+replace placeholder; log node ids below
+- WIDGETS (fig: merged node id, embed block): 1-1 d1a7ff78-b4a3 (.413318); 1-7 914eccf3-59ae (.413319)  [published live on create; ifRev=2 accepted]
+- 2-2 be4e4690-c6ac (.413320)
+- 2-3 e50470c0-c0d9 (.413321)
+- 3-1 9f42d5ed-17f5 (.413322). Fidelity check (check_widgets.py on live read): 1-1,1-7,2-2,2-3,3-1 IDENTICAL to widgets_v2_code
+- 3-8 588a14ae-026e (.413323); 3-7 2858332c-2550 (.413324)
+- 3-3 eefd707d-458a (.413325)
+- 4-1 3849b2b4-ac47 (.413326)
+- 4-2 a90188fd-4209 (.413327)
+- 4-5 86389903-c7f3 (.413328)
+- 4-6 03b0bc45-8ed5 (.413329)
+- 5-1 2d9525a5-0613 (.413330)
+- 5-2 068078df-1ae4 (.413331)
+- 5-3 e646882b-b114 (.413332)
+- 5-4 b81178c1-b9c4 (.413333)
+- 6-1 184b1482-666d (.413334)
+- 6-5 d8034765-ee82 (.413335)
+- 6-7 d4eb5726-edd6 (.413336)
+- 6-7: WIDTH ADJUST (cause boxes cw 160->166, gap 17.33->10) draft-edit+published pub2; local widgets_v2_code/ax6_6-7.jsx updated to match
+- 6-8 524d8ec0-bda3 (.413337) — tab1 widgets complete (20/53)
+- 7-1 fbc7037a-7cee (.506944) tab2
+- 7-3 c92be6c3-6d6c (.506945) tab2
+- 7-4 5086a925-94bd (.506946) tab2
+- 7-5 1f73bcb8-3f90 (.506947) tab2 — axis 7 done
+- 8-1 b5d42682-0cb1 (.506948) tab2
+- 8-7 583fee28-9064 (.506949) tab2
+- 8-8 36b6f8a4-43da (.506950) tab2
+- 8-9 c2b5a6c2-6745 (.506951) tab2
+- 8-10 98bbbf4d-923e (.506952) tab2 (screenshot OK) — axis 8 done
+- 9-1 37fee818-baa4 (.506953) tab2
+- 9-4 e75789c5-7e74 (.506954) tab2
+- 9-6 3facd368-4e9c (.506955) tab2 (screenshot OK)
+- 9-7 2017615f-beac (.506956) tab2
+- 9-8 148bf550-cbf2 (.506957) tab2
+- 9-9 4a6703b2-75cf (.506958) tab2
+- 9-10 60ac148c-7c8e (.506959) tab2 (screenshot OK) — axis 9 done
+- 10-1 8bd6cb59-efdd (.506960) tab2
+- 10-2 3922da86-7889 (.506961) tab2
+- 10-4 6fcf8f39-56bf (.506962) tab2
+- 10-5 3f6fed16-364f (.506963) tab2 (screenshot OK)
+- 10-6 48a4131e-488b (.506964) tab2
+- 10-9 cefb7a47-8392 (.506965) tab2 (screenshot OK) — axis 10 done
+- 11-1 2b7e9490-ee9e (.506966) tab2
+- 11-2 e7b8c17c-b56f (.506967) tab2
+- 11-3 daa4f031-ecf6 (.506968) tab2
+- 11-5 e65e74ce-9af3 (.506969) tab2
+- 11-4 49a403f4-d235 (.506970) tab2 — axis 11 done
+- 12-1 0407999b-faa0 (.506971) tab2
+- 12-2 8f7a6ac5-c79f (.506972) tab2
+- 12-3 c60f3399-6968 (.506973) tab2
+- 12-4 a49872df-78e0 (.506974) tab2
+- 12-5 6953cb72-ff1d (.506975) tab2
+- 12-6 77f26948-c238 (.506976) tab2
+## Widgets: ALL 53 created+published (tab2 rev 35). Next: screenshots 12-3/12-4, fidelity check, doc checks, export.
+- screenshots 12-3,12-4 OK
+- fidelity check: 53/53 widgets match widgets_v2_code (ignoring trailing newline; 8-10,10-1,10-5 differ only by Unicode NFC reordering of shadda+kasra, visually identical)
+- doc checks (tab md exports in build/doc_md_v2): 0 WIDGETPH, 0 '[[', 0 <br; citations 9225=9225 per-number identical per tab; 43 images each before caption (multi-panel groups OK); 53 widgets; «ص» counts equal src (24/31)
+- exported tab docx raw -> build/export_v2/tab{1,2,3}_raw.docx (tab2: 1 widget over 32-chart cap kept as text)
+- tab2_patched.docx: 12-6 screenshot inserted (patch_widget_img.py); media 51
+- merged_raw -> fix_lists -> fix_rtl = build/export_v2/merged_final.docx
+- EXPORT saved: exports/المادة العلمية والحقيبة التدريبية الكاملة — المحاور 1 إلى 12.docx (9,748,202 B); verified testzip/cites 9225/0 br/0 [[/96 media/A4/RTL; v1 docx removed from exports (identical copy kept in merged/v1/)
+- [x] DONE: cross_axis_issues_v2.md + report_v2.md written; scripts archived in build/. Handback next.
